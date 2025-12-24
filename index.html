@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bethel | IT Student Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-mode">
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Tech journey</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle">Toggle Theme</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="home-container">
+        <div class="home-text">
+            <h1>welcome to<br> My Tech journey</h1>
+            <p><h>This is my journey as an Information Technology <br> student
+                    from learning the basics to building real <br> projects.<br>
+                    Each step shows how I’m growing, what <br> I’ve learned, and what I hope to achieve <br>in the world of technology.</h3></p>
+        </div>
+        <div class="home-image">
+            <img src="jorney.jpg" alt="Description of your image">
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                My name is Bethel Tadele, and I am a passionate second-year Information Technology student at Ambo University. From the moment I began my studies, I found myself drawn to the power of technology to solve real-world problems and improve lives. I believe that IT is more than just programming — it's about creating smart solutions, connecting people, and building tools that shape the future.
+            </p>
+            <p>
+                I am deeply committed to growing both academically and personally in this field. Over time, I’ve developed skills in programming, basic web development, and algorithm problem-solving. I constantly challenge myself to learn new concepts, take on small projects, and explore different areas of IT — from software development to system analysis.
+            </p>
+            <p>
+                Through this portfolio, I hope to share my journey, showcase my progress, and connect with others who are also passionate about technology. My goal is to become a skilled and creative IT professional who can make a meaningful impact in the tech world.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Project 1</h3>
+                <p>Personal Website and table (HTML & CSS)
+                    What I learned: Web design basics, using HTML elements, and styling pages with CSS.<br>
+                    Description: A simple personal website that introduces about student resoranat and how to contact me</p>
+                <p><strong>Tech Used:</strong> HTML, CSS </p>
+            </div>
+            <div class="project">
+                <h3>project 2</h3>
+                <p>Created my personal portfolio website</p>
+                <p><strong>Tech Used:</strong> HTML, CSS, js</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Bethel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
